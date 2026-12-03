@@ -18,9 +18,9 @@ tile with 1 image - updated 3/12/26
 <div class="activity-card border-orange-400">
                 <h2 class="text-3xl font-bold text-center text-orange-400 mb-6"></h2>
                 <div class="flex justify-center">
-                    <img src="https://johanka2014.github.io/get_ready_for_movers/mod_4/6.JPG" alt="image" class="rounded-2xl shadow-md w-full max-w-2xl">
+                    <img src="https://johanka2014.github.io/get_ready_for_movers/mod_4/1.JPG" alt="image" class="rounded-2xl shadow-md w-full max-w-4xl">
                 </div>
-            </div>
+</div>
 
 …
 
@@ -69,7 +69,7 @@ tile with audio - updated 3/12/26
 <div class="activity-card border-orange-400">
                 <h2 class="text-3xl font-bold text-center text-orange-400 mb-6"></h2>
                 <div class="flex flex-col items-center gap-6">
-                    <img src="https://johanka2014.github.io/get_ready_for_movers/mod_4/24.png" alt="image" class="rounded-2xl shadow-md w-full max-w-2xl">
+                    <img src="https://johanka2014.github.io/get_ready_for_movers/mod_4/24.png" alt="image" class="rounded-2xl shadow-md w-full max-w-4xl">
                     <p class="text-lg text-gray-600"></p>
                     <audio controls src="https://johanka2014.github.io/get_ready_for_movers/mod_4/18.mp3" class="w-full max-w-md">
                         Your browser does not support the audio element.
@@ -85,7 +85,7 @@ activity link
                     <h2 class="text-3xl font-bold text-center text-pink-600 mb-6">Project Review</h2>
                     <div class="grid md:grid-cols-2 gap-8 items-center">
                         <div>
-                            <img src="https://johanka2014.github.io/i_wonder_2/mod_5/24.png" alt="Project review" class="rounded-2xl shadow-md w-full">
+                            <img src="https://johanka2014.github.io/i_wonder_2/mod_5/24.png" alt="image" class="rounded-2xl shadow-md w-full">
                         </div>
                         <div class="text-center">
                             <p class="text-xl mb-6 text-gray-600">Review the story in the digital book!</p>
@@ -104,7 +104,7 @@ https://johanka2014.github.io/i_wonder_2/mod_4/12.png
                     <h2 class="text-3xl font-bold text-center text-teal-600 mb-6">Clothing words</h2>
                     <div class="grid md:grid-cols-2 gap-8 items-center">
                         <div>
-                            <img src="https://johanka2014.github.io/get_ready_for_starters/mod_5/vocab.png" alt="Clothing words" class="rounded-2xl shadow-md w-full">
+                            <img src="https://johanka2014.github.io/get_ready_for_starters/mod_5/vocab.png" alt="image" class="rounded-4xl shadow-md w-full">
                         </div>
                         <div class="text-center">
                             <p class="text-xl mb-6 text-gray-600">Play a game to match the words to the pictures!</p>
@@ -121,11 +121,11 @@ two columns?
                     <h2 class="text-3xl font-bold text-center text-teal-600 mb-6">Clothing words</h2>
                     <div class="grid md:grid-cols-2 gap-8 items-center">
                         <div>
-                            <img src="https://johanka2014.github.io/get_ready_for_starters/mod_5/vocab.png" alt="Clothing words" class="rounded-2xl shadow-md w-full">
+                            <img src="https://johanka2014.github.io/get_ready_for_starters/mod_5/vocab.png" alt="image" class="rounded-4xl shadow-md w-full">
                         </div>
                         <div class="text-center">
                             <div>
-                            <img src="https://johanka2014.github.io/get_ready_for_starters/mod_5/vocab.png" alt="Clothing words" class="rounded-2xl shadow-md w-full">
+                            <img src="https://johanka2014.github.io/get_ready_for_starters/mod_5/vocab.png" alt="image" class="rounded-4xl shadow-md w-full">
                         </div>
                         </div>
                     </div>   
@@ -180,8 +180,31 @@ original code
 
 <div class="activity-card border-violet-400">
                 <h2 class="text-3xl font-bold text-center text-violet-600 mb-6">In the playground</h2>
-                <img src="https://placehold.co/800x400/8b5cf6/FFFFFF?text=Let's+Play!" alt="Placeholder" class="rounded-2xl shadow-md w-full mx-auto">
+                <img src="https://placehold.co/800x400/8b5cf6/FFFFFF?text=Let's+Play!" alt="Placeholder" class="rounded-4xl shadow-md w-full mx-auto">
                 <p class="text-center mt-4 text-xl">Games about playground toys and activities.</p>
+            </div>
+
+<div class="activity-card border-orange-400">
+            <h2 class="text-3xl font-bold text-center text-orange-400 mb-6"></h2>
+            <div class="flex justify-center">
+                <img src="https://johanka2014.github.io/get_ready_for_movers/mod_4/1.JPG" alt="image" class="rounded-2xl shadow-md w-full max-w-4xl">
+            </div>
+            <div class="flex justify-center">
+                <img src="https://johanka2014.github.io/get_ready_for_movers/mod_4/2.JPG" alt="image" class="rounded-2xl shadow-md w-full max-w-4xl">
+            </div>
+        </div>
+
+
+
+<div class="activity-card border-orange-400">
+                <h2 class="text-3xl font-bold text-center text-orange-400 mb-6"></h2>
+                <div class="flex flex-col items-center gap-6">
+                    <img src="https://johanka2014.github.io/get_ready_for_movers/mod_4/33.png" alt="image" class="rounded-2xl shadow-md w-full max-w-4xl">
+                    <p class="text-lg text-gray-600"></p>
+                    <audio controls src="https://johanka2014.github.io/get_ready_for_movers/mod_4/24.mp3" class="w-full max-w-md">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
             </div>
 
 
